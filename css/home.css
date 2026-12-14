@@ -367,11 +367,12 @@
 .hero-tagline {
     display: flex;
     align-items: center;
+    justify-content: center;
     gap: 22px;
     min-height: 65px;
     color: #FFFFFF;
-    font-size: 14px;
-    font-weight: 700;
+    font-size: 16px;
+    font-weight: 500;
 }
 
 .hero-tagline i {
