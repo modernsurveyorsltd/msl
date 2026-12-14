@@ -1,3 +1,52 @@
+<style>
+/* QUICK LINKS */
+.footer-links a {
+    font-size: 16px;
+    font-weight: 500;
+    line-height: 2;
+}
+
+.footer-links h3 {
+    font-size: 19px;
+    font-weight: 700;
+}
+
+/* CONTACT INFORMATION */
+.footer-contact h3 {
+    font-size: 19px;
+    font-weight: 700;
+}
+
+.fc-text,
+.fc-text strong,
+.fc-text a {
+    font-size: 15px;
+}
+
+.fc-text {
+    line-height: 1.8;
+}
+
+/* WHATSAPP & FACEBOOK */
+.fc-social {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin-top: 20px;
+}
+
+.fc-social img {
+    width: 35px;
+    height: 35px;
+    object-fit: contain;
+    transition: transform 0.3s ease;
+}
+
+.fc-social a:hover img {
+    transform: scale(1.15);
+}
+</style>
+
 
 <link rel="stylesheet"
 href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
@@ -9,17 +58,22 @@ href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
         <!-- COMPANY INFO -->
         <div class="footer-brand">
             <a href="{{BASE}}index.html">
-                <img src="{{BASE}}assets/images/msl-logo.png" alt="Modern Surveyors LTD.">
+            <img src="{{BASE}}assets/images/msl-logo.png"
+            alt="Modern Surveyors LTD.">
             </a>
 
             <p>
-                Modern Surveyors Limited,
-                 Established in 1972, Modern Surveyors Limited 
-                 is one of Bangladesh's oldest survey firms and a 
-                 Bangladesh Bank Category “A” approved valuation firm, 
-                 delivering reliable surveying, valuation and geospatial 
-                 solutions with professionalism and precision.
-            </p>
+            <h3 style="font-size: 18px; font-weight: 700; margin-bottom: 12px;">
+    Modern Surveyors Limited
+</h3>
+
+<p style="text-align: justify; font-size: 15px;">    Established in 1972, Modern Surveyors Limited is recognized
+    as Bangladesh's first certified survey company and one of
+    the country's oldest and most established survey firms.
+    As a Bangladesh Bank Category “A” approved valuation firm,
+    the company delivers reliable surveying, valuation and
+    geospatial solutions with professionalism, accuracy and precision.
+</p>
         </div>
 
         <!-- QUICK LINKS -->
@@ -39,7 +93,6 @@ href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
             <h3>Our Services</h3>
 
             <a href="{{BASE}}pages/services.html">Services</a>
-            <a href="{{BASE}}pages/equipment.html">Equipment</a>
             <a href="{{BASE}}pages/projects.html">Projects</a>
             <a href="{{BASE}}pages/clients.html">Client List</a>
 
@@ -70,10 +123,26 @@ href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
     </div>
 
     <div class="fc-row">
+        <a class="fc-icon" href="tel:+8801711529413" aria-label="Phone"><i class="fas fa-mobile-screen-button"></i></a>
+        <span class="fc-text">
+            <strong>Phone:</strong>
+            <a href="tel:+8801711529413">+8801711529413</a>
+        </span>
+    </div>
+
+    <div class="fc-row">
         <a class="fc-icon" href="tel:+880247122770" aria-label="Telephone"><i class="fas fa-phone"></i></a>
         <span class="fc-text">
             <strong>Telephone:</strong>
             <a href="tel:+880247122770">+880247122770</a>
+        </span>
+    </div>
+
+    <div class="fc-row">
+        <a class="fc-icon" href="tel:+8802223384483" aria-label="Telephone"><i class="fas fa-phone"></i></a>
+        <span class="fc-text">
+            <strong>Telephone:</strong>
+            <a href="tel:+8802223384483">+8802223384483</a>
         </span>
     </div>
 

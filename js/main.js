@@ -1,4 +1,3 @@
-
 /* =========================================
    MODERN SURVEYORS LTD.
    MAIN JAVASCRIPT
