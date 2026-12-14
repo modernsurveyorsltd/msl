@@ -214,8 +214,8 @@ img {
 .nav-menu a {
     position: relative;
     color: var(--primary);
-    font-size: 13px;
-    font-weight: 700;
+    font-size: 15px !important;
+    font-weight: 600 !important;
     white-space: nowrap;
     transition: var(--transition);
 }
