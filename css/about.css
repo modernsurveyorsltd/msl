@@ -83,7 +83,7 @@
 .about-intro-grid {
     display: grid;
     grid-template-columns: 1fr 1fr;
-    align-items: center;
+    align-items: start;
     gap: 75px;
 }
 
@@ -142,8 +142,10 @@
 .about-intro-content > p {
     color: var(--text-light);
     font-size: 17px;
-    line-height: 1.9;
-    margin-bottom: 18px;
+    font-weight: 500;
+    line-height: 1.8;
+    text-align: justify;
+    margin-bottom: 16px;
 }
 
 
