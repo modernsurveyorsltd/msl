@@ -1,204 +1,261 @@
-<style>
-/* QUICK LINKS */
-.footer-links a {
-    font-size: 16px;
-    font-weight: 500;
-    line-height: 2;
-}
 
-.footer-links h3 {
-    font-size: 19px;
-    font-weight: 700;
-}
-
-/* CONTACT INFORMATION */
-.footer-contact h3 {
-    font-size: 19px;
-    font-weight: 700;
-}
-
-.fc-text,
-.fc-text strong,
-.fc-text a {
-    font-size: 15px;
-}
-
-.fc-text {
-    line-height: 1.8;
-}
-
-/* WHATSAPP & FACEBOOK */
-.fc-social {
-    display: flex;
-    align-items: center;
-    gap: 15px;
-    margin-top: 20px;
-}
-
-.fc-social img {
-    width: 35px;
-    height: 35px;
-    object-fit: contain;
-    transition: transform 0.3s ease;
-}
-
-.fc-social a:hover img {
-    transform: scale(1.15);
-}
-</style>
-
-
-<link rel="stylesheet"
-href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+<!-- FONT AWESOME -->
+<link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+>
 
 <footer class="site-footer">
 
     <div class="container footer-main">
 
-        <!-- COMPANY INFO -->
+        <!-- COMPANY INFORMATION -->
         <div class="footer-brand">
-            <a href="{{BASE}}index.html">
-            <img src="{{BASE}}assets/images/msl-logo.png"
-            alt="Modern Surveyors LTD.">
-            </a>
 
+            <!-- LOGO + COMPANY NAME -->
+            <div class="footer-brand-top">
+
+                <a
+                    href="{{BASE}}index.html"
+                    class="footer-brand-logo"
+                >
+                    <img
+                        src="{{BASE}}assets/images/msl-logo.png"
+                        alt="Modern Surveyors LTD."
+                    >
+                </a>
+
+                <h3>Modern Surveyors Limited</h3>
+
+            </div>
+
+            <!-- COMPANY DETAILS -->
             <p>
-            <h3 style="font-size: 18px; font-weight: 700; margin-bottom: 12px;">
-    Modern Surveyors Limited
-</h3>
+                Established in 1972, Modern Surveyors Limited is recognized
+                as Bangladesh's first certified survey company and one of
+                the country's oldest and most established survey firms.
+                As a Bangladesh Bank Category “A” approved valuation firm,
+                the company delivers reliable surveying, valuation and
+                geospatial solutions with professionalism, accuracy and
+                precision.
+            </p>
 
-<p style="text-align: justify; font-size: 15px;">    Established in 1972, Modern Surveyors Limited is recognized
-    as Bangladesh's first certified survey company and one of
-    the country's oldest and most established survey firms.
-    As a Bangladesh Bank Category “A” approved valuation firm,
-    the company delivers reliable surveying, valuation and
-    geospatial solutions with professionalism, accuracy and precision.
-</p>
         </div>
+
 
         <!-- QUICK LINKS -->
         <div class="footer-links">
+
             <h3>Quick Links</h3>
 
             <a href="{{BASE}}index.html">Home</a>
             <a href="{{BASE}}pages/about.html">About Us</a>
-            
-            
-            <a href="{{BASE}}pages/team.html">Our Team</a>
-            <a href="{{BASE}}pages/contact.html">Contact Us</a>
-        </div>
-
-        <!-- OUR SERVICES -->
-        <div class="footer-links">
-            <h3>Our Services</h3>
-
-            <a href="{{BASE}}pages/services.html">Services</a>
             <a href="{{BASE}}pages/projects.html">Projects</a>
             <a href="{{BASE}}pages/clients.html">Client List</a>
+            <a href="{{BASE}}pages/contact.html">Contact Us</a>
 
         </div>
 
-        <!-- CONTACT -->
+
         <!-- CONTACT INFORMATION -->
-<div class="footer-contact">
+        <div class="footer-contact">
 
-    <h3>Contact Information</h3>
+            <h3>Contact Information</h3>
 
-    <div class="fc-row">
-        <a class="fc-icon" href="https://www.google.com/maps/place/Chand+Mansion,+66+Dilkusha,+Dhaka+1000/"
-           target="_blank" rel="noopener noreferrer" aria-label="Address"><i class="fas fa-location-dot"></i></a>
-        <span class="fc-text">
-            <strong>Address:</strong>
-            <a href="https://www.google.com/maps/place/Chand+Mansion,+66+Dilkusha,+Dhaka+1000/"
-               target="_blank" rel="noopener noreferrer">Chand Mansion (5th Floor), 66 Dilkusha Commercial Area, Dhaka</a>
-        </span>
+
+            <!-- ADDRESS -->
+            <div class="fc-row">
+
+                <a
+                    class="fc-icon"
+                    href="https://www.google.com/maps/place/Chand+Mansion,+66+Dilkusha,+Dhaka+1000/"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    aria-label="Address"
+                >
+                    <i class="fas fa-location-dot"></i>
+                </a>
+
+                <span class="fc-text">
+                    <strong>Address:</strong>
+
+                    <a
+                        href="https://www.google.com/maps/place/Chand+Mansion,+66+Dilkusha,+Dhaka+1000/"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                    >
+                        Chand Mansion (5th Floor), 66 Dilkusha Commercial
+                        Area, Dhaka-1000, Bangladesh
+                    </a>
+                </span>
+
+            </div>
+
+
+            <!-- PHONE NUMBERS -->
+            <div class="fc-row">
+
+                <a
+                    class="fc-icon"
+                    href="tel:+8801713332404"
+                    aria-label="Phone"
+                >
+                    <i class="fas fa-mobile-screen-button"></i>
+                </a>
+
+                <span class="fc-text">
+
+                    <strong>Phone:</strong>
+
+                    <span class="fc-number-group">
+
+                        <a href="tel:+8801713332404">
+                            +8801713332404
+                        </a>
+
+                        <span class="fc-separator">|</span>
+
+                        <a href="tel:+8801711529413">
+                            +8801711529413
+                        </a>
+
+                    </span>
+
+                </span>
+
+            </div>
+
+
+            <!-- TELEPHONE NUMBERS -->
+            <div class="fc-row">
+
+                <a
+                    class="fc-icon"
+                    href="tel:+880247122770"
+                    aria-label="Telephone"
+                >
+                    <i class="fas fa-phone"></i>
+                </a>
+
+                <span class="fc-text">
+
+                    <strong>Telephone:</strong>
+
+                    <span class="fc-number-group">
+
+                        <a href="tel:+880247122770">
+                            +880247122770
+                        </a>
+
+                        <span class="fc-separator">|</span>
+
+                        <a href="tel:+8802223384483">
+                            +8802223384483
+                        </a>
+
+                    </span>
+
+                </span>
+
+            </div>
+
+
+            <!-- EMAIL -->
+            <div class="fc-row">
+
+                <a
+                    class="fc-icon"
+                    href="mailto:modernsurveyors1972@gmail.com"
+                    aria-label="Email"
+                >
+                    <i class="fas fa-envelope"></i>
+                </a>
+
+                <span class="fc-text">
+
+                    <strong>Email:</strong>
+
+                    <a href="mailto:modernsurveyors1972@gmail.com">
+                        modernsurveyors1972@gmail.com
+                    </a>
+
+                </span>
+
+            </div>
+
+
+            <!-- SOCIAL LINKS -->
+            <div class="fc-social">
+
+                <a
+                    href="https://wa.me/8801713332404"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    aria-label="WhatsApp"
+                >
+                    <img
+                        src="{{BASE}}assets/images/whatsapp.png"
+                        alt="WhatsApp"
+                    >
+                </a>
+
+
+                <a
+                    href="https://www.facebook.com/link"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    aria-label="Facebook"
+                >
+                    <img
+                        src="{{BASE}}assets/images/facebook.png"
+                        alt="Facebook"
+                    >
+                </a>
+
+            </div>
+
+        </div>
+
     </div>
 
-    <div class="fc-row">
-        <a class="fc-icon" href="tel:+8801713332404" aria-label="Phone"><i class="fas fa-mobile-screen-button"></i></a>
-        <span class="fc-text">
-            <strong>Phone:</strong>
-            <a href="tel:+8801713332404">+8801713332404</a>
-        </span>
-    </div>
-
-    <div class="fc-row">
-        <a class="fc-icon" href="tel:+8801711529413" aria-label="Phone"><i class="fas fa-mobile-screen-button"></i></a>
-        <span class="fc-text">
-            <strong>Phone:</strong>
-            <a href="tel:+8801711529413">+8801711529413</a>
-        </span>
-    </div>
-
-    <div class="fc-row">
-        <a class="fc-icon" href="tel:+880247122770" aria-label="Telephone"><i class="fas fa-phone"></i></a>
-        <span class="fc-text">
-            <strong>Telephone:</strong>
-            <a href="tel:+880247122770">+880247122770</a>
-        </span>
-    </div>
-
-    <div class="fc-row">
-        <a class="fc-icon" href="tel:+8802223384483" aria-label="Telephone"><i class="fas fa-phone"></i></a>
-        <span class="fc-text">
-            <strong>Telephone:</strong>
-            <a href="tel:+8802223384483">+8802223384483</a>
-        </span>
-    </div>
-
-    <div class="fc-row">
-        <a class="fc-icon" href="mailto:modernsurveyors1972@gmail.com" aria-label="Email"><i class="fas fa-envelope"></i></a>
-        <span class="fc-text">
-            <strong>Email:</strong>
-            <a href="mailto:modernsurveyors1972@gmail.com">modernsurveyors1972@gmail.com</a>
-        </span>
-    </div>
-
-    <div class="fc-social">
-    <a href="https://wa.me/8801713332404" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp">
-        <img src="{{BASE}}assets/images/whatsapp.png" alt="WhatsApp">
-    </a>
-
-    <a href="https://www.facebook.com/link" target="_blank" rel="noopener noreferrer" aria-label="Facebook">
-
-        <img src="{{BASE}}assets/images/facebook.png" alt="Facebook">
-    </a>
-</div>
-
-</div>
-
-    </div>
-    
-    
-    <!-- /footer-main -->
 
     <!-- COPYRIGHT -->
-<div class="footer-bottom">
-    <div class="container footer-bottom-content">
+    <div class="footer-bottom">
 
-        <p style="font-size: 15px;">
-            &copy; <span id="currentYear"></span>
-            Modern Surveyors LTD. All Rights Reserved.
-        </p>
+        <div class="container footer-bottom-content">
 
-        <p style="font-size: 15px;">
-            Developed by
-            <a href="https://lighthouse-lab.vercel.app/" target="_blank" rel="noopener noreferrer">Light House Lab</a>
-        </p>
+            <p>
+                &copy;
+                <span id="currentYear"></span>
+                Modern Surveyors LTD. All Rights Reserved.
+            </p>
+
+            <p>
+                Developed by
+
+                <a
+                    href="https://lighthouse-lab.vercel.app/"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                >
+                    Light House Lab
+                </a>
+            </p>
+
+        </div>
 
     </div>
-</div>
 
 </footer>
 
 
 <!-- WHATSAPP STICKY BUTTON -->
-<a href="https://wa.me/8801713332404"
-   class="whatsapp-sticky-btn"
-   target="_blank"
-   rel="noopener noreferrer"
-   aria-label="Chat with us on WhatsApp">
-
+<a
+    href="https://wa.me/8801713332404"
+    class="whatsapp-sticky-btn"
+    target="_blank"
+    rel="noopener noreferrer"
+    aria-label="Chat with us on WhatsApp"
+>
     <i class="fab fa-whatsapp"></i>
-
 </a>
