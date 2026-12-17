@@ -14,9 +14,9 @@
     display: flex;
     align-items: center;
 
-    background-image: url(
-        "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=2000&q=90"
-    );
+background-image: url(
+    "https://images.unsplash.com/photo-1547455731-491e963f5e8c?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D"
+);
 
     background-size: cover;
     background-position: center;
@@ -128,7 +128,7 @@
     align-items: flex-end;
     justify-content: space-between;
     gap: 30px;
-    margin-bottom: 35px;
+    margin-bottom: 40px;
 }
 
 .projects-heading > div {
@@ -172,63 +172,6 @@
 
 
 /* =========================================
-   PROJECT FILTER BUTTONS
-========================================= */
-
-.project-filter {
-    display: flex;
-    justify-content: flex-start;
-    align-items: center;
-    flex-wrap: wrap;
-    gap: 12px;
-
-    margin-bottom: 40px;
-    padding-bottom: 25px;
-
-    border-bottom: 1px solid var(--border);
-}
-
-.filter-btn {
-    padding: 14px 25px;
-
-    border: 1px solid var(--border);
-    border-radius: 15px;
-
-    background: var(--white);
-    color: var(--text);
-
-    font-family: var(--font-body);
-    font-size: 15px;
-    font-weight: 700;
-
-    cursor: pointer;
-
-    transition:
-        background 0.3s ease,
-        color 0.3s ease,
-        border-color 0.3s ease,
-        transform 0.3s ease;
-}
-
-.filter-btn:hover {
-    border-color: var(--primary);
-    color: var(--primary);
-    transform: translateY(-2px);
-}
-
-.filter-btn.active {
-    background: var(--primary);
-    color: var(--white);
-    border-color: var(--primary);
-}
-
-.filter-btn.active:hover {
-    background: var(--primary-dark);
-    color: var(--white);
-}
-
-
-/* =========================================
    PROJECT GRID
 ========================================= */
 
@@ -255,8 +198,7 @@
     transition:
         transform 0.35s ease,
         box-shadow 0.35s ease,
-        border-color 0.35s ease,
-        opacity 0.3s ease;
+        border-color 0.35s ease;
 }
 
 .portfolio-card:hover {
@@ -315,24 +257,6 @@
     font-weight: 800;
 }
 
-.portfolio-image .portfolio-category {
-    position: absolute;
-    top: 18px;
-    right: 18px;
-
-    max-width: calc(100% - 85px);
-    padding: 9px 12px;
-
-    background: var(--accent);
-    color: var(--primary-dark);
-
-    border-radius: 4px;
-
-    font-size: 10px;
-    font-weight: 800;
-    letter-spacing: 1px;
-}
-
 
 /* =========================================
    PROJECT CONTENT
@@ -367,60 +291,7 @@
     color: var(--text-light);
     font-size: 17px;
     line-height: 1.8;
-    margin-bottom: 22px;
-}
-
-
-/* =========================================
-   PROJECT META
-========================================= */
-
-.portfolio-meta {
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    gap: 10px;
-
-    padding-top: 17px;
-    border-top: 1px solid var(--border);
-
-    font-size: 13px;
-}
-
-.portfolio-meta span {
-    color: var(--text-light);
-}
-
-.portfolio-meta strong {
-    color: var(--primary);
-    text-align: right;
-    font-size: 13px;
-    font-weight: 800;
-}
-
-
-/* =========================================
-   FILTER ANIMATION
-========================================= */
-
-.portfolio-card.hidden {
-    display: none;
-}
-
-.project-empty {
-    display: none;
-    padding: 35px 20px;
-
-    text-align: center;
-    color: var(--text-light);
-    font-size: 16px;
-
-    background: var(--light-bg);
-    border-radius: 8px;
-}
-
-.project-empty.show {
-    display: block;
+    margin-bottom: 0;
 }
 
 
@@ -610,17 +481,6 @@
         font-size: 16px;
     }
 
-    .project-filter {
-        gap: 9px;
-        margin-bottom: 30px;
-    }
-
-    .filter-btn {
-        padding: 14px 20px;
-        font-size: 14px;
-        border-radius: 15px;
-    }
-
     .portfolio-content p {
         font-size: 16px;
     }
@@ -691,16 +551,6 @@
         font-size: 15px;
     }
 
-    .project-filter {
-        gap: 8px;
-    }
-
-    .filter-btn {
-        padding: 12px 17px;
-        font-size: 13px;
-        border-radius: 15px;
-    }
-
     .project-portfolio-grid {
         grid-template-columns: 1fr;
         gap: 22px;
@@ -724,19 +574,6 @@
 
     .portfolio-label {
         font-size: 10px;
-    }
-
-    .portfolio-image .portfolio-category {
-        font-size: 9px;
-        padding: 8px 10px;
-    }
-
-    .portfolio-meta {
-        font-size: 12px;
-    }
-
-    .portfolio-meta strong {
-        font-size: 12px;
     }
 
     .projects-contact-section {
