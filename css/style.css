@@ -617,7 +617,7 @@ label {
 }
 
 
-/* QUICK LINKS - ONE COLUMN */
+/* QUICK LINKS - TWO COLUMNS */
 
 .footer-links {
     display: grid;
@@ -627,7 +627,19 @@ label {
 }
 
 .footer-links h3 {
-    grid-column: 1;
+    grid-column: 1 / -1;
+}
+
+.footer-links-wrapper {
+    display: grid;
+    grid-template-columns: repeat(2, max-content);
+    column-gap: 35px;
+    align-items: start;
+}
+
+.footer-links-column {
+    display: flex;
+    flex-direction: column;
 }
 
 .footer-links a {
@@ -642,7 +654,6 @@ label {
     color: var(--accent);
     transform: translateX(3px);
 }
-
 
 /* FOOTER CONTACT */
 
