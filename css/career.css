@@ -1,0 +1,430 @@
+
+/* =========================================
+   MSL CAREER PAGE
+========================================= */
+
+
+/* =========================================
+   HERO
+========================================= */
+
+.career-hero {
+    min-height: 440px;
+    display: flex;
+    align-items: center;
+
+    background-image: url(
+        "https://images.unsplash.com/photo-1521737711867-e3b97375f902?auto=format&fit=crop&w=2000&q=85"
+    );
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+.career-hero .page-hero-overlay {
+    background: linear-gradient(
+        90deg,
+        rgba(10, 43, 29, 0.96) 0%,
+        rgba(15, 57, 39, 0.86) 55%,
+        rgba(15, 57, 39, 0.48) 100%
+    );
+}
+
+.career-hero .page-hero-content {
+    position: relative;
+    z-index: 2;
+    padding-top: 130px;
+    padding-bottom: 80px;
+}
+
+.career-hero-label {
+    display: inline-block;
+    color: var(--accent-light);
+    font-size: 15px;
+    font-weight: 800;
+    letter-spacing: 3px;
+    margin-bottom: 18px;
+}
+
+.career-hero h1 {
+    max-width: 800px;
+    color: #FFFFFF;
+    font-family: var(--font-heading);
+    font-size: clamp(36px, 5vw, 58px);
+    line-height: 1.15;
+    font-weight: 800;
+    margin-bottom: 20px;
+}
+
+.career-hero h1 span {
+    display: block;
+    color: var(--accent-light);
+}
+
+.career-hero .page-hero-content > p {
+    max-width: 600px;
+    color: rgba(255, 255, 255, 0.86);
+    font-size: 17px;
+    line-height: 1.8;
+}
+
+
+/* =========================================
+   INTRODUCTION
+========================================= */
+
+.career-intro-section {
+    padding: 85px 0 55px;
+}
+
+.career-intro-content {
+    max-width: 850px;
+}
+
+.career-intro-content h2 {
+    font-family: var(--font-heading);
+    font-size: clamp(30px, 4vw, 42px);
+    line-height: 1.25;
+    color: var(--text);
+    margin: 14px 0 20px;
+}
+
+.career-intro-content h2 span {
+    color: var(--primary);
+}
+
+.career-intro-content p {
+    color: var(--text-light);
+    font-size: 16px;
+    line-height: 1.85;
+    margin-bottom: 13px;
+}
+
+
+/* =========================================
+   APPLICATION SECTION
+========================================= */
+
+.career-application-section {
+    padding: 45px 0 100px;
+}
+
+.career-form-wrapper {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 45px;
+    background: var(--white);
+    border: 1px solid var(--border);
+    border-radius: 16px;
+    box-shadow: 0 12px 40px rgba(16, 58, 42, 0.07);
+}
+
+.career-form-heading {
+    margin-bottom: 32px;
+}
+
+.career-form-heading h2 {
+    color: var(--text);
+    font-family: var(--font-heading);
+    font-size: clamp(30px, 4vw, 38px);
+    margin: 12px 0;
+}
+
+.career-form-heading h2 span {
+    color: var(--primary);
+}
+
+.career-form-heading p {
+    color: var(--text-light);
+    font-size: 15px;
+    line-height: 1.7;
+}
+
+
+/* =========================================
+   FORM GRID
+========================================= */
+
+.career-form-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 23px 20px;
+}
+
+.career-field {
+    display: flex;
+    flex-direction: column;
+    gap: 9px;
+}
+
+.career-field > label {
+    color: var(--text);
+    font-size: 14px;
+    font-weight: 700;
+}
+
+.career-field input,
+.career-field select {
+    width: 100%;
+    min-height: 52px;
+    padding: 0 15px;
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    outline: none;
+    background: #FFFFFF;
+    color: var(--text);
+    font-family: var(--font-body);
+    font-size: 14px;
+    transition: border-color 0.25s ease, box-shadow 0.25s ease;
+}
+
+.career-field input:focus,
+.career-field select:focus {
+    border-color: var(--primary-light);
+    box-shadow: 0 0 0 3px rgba(38, 118, 83, 0.10);
+}
+
+
+/* =========================================
+   CV UPLOAD
+========================================= */
+
+.career-upload-field {
+    margin-top: 28px;
+}
+
+.career-upload-box {
+    min-height: 175px;
+    padding: 25px;
+    border: 2px dashed #B9CBBF;
+    border-radius: 10px;
+    background: #F5F8F3;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 9px;
+    cursor: pointer;
+    text-align: center;
+    transition: 0.25s ease;
+}
+
+.career-upload-box:hover {
+    border-color: var(--primary);
+    background: #EDF4ED;
+}
+
+.career-upload-icon {
+    width: 48px;
+    height: 48px;
+    border-radius: 50%;
+    background: #DDE9DF;
+    color: var(--primary);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 21px;
+}
+
+.career-upload-box strong {
+    color: var(--primary);
+    font-size: 16px;
+    overflow-wrap: anywhere;
+}
+
+.career-upload-box > span:last-of-type {
+    color: var(--text-light);
+    font-size: 13px;
+}
+
+.career-upload-box input {
+    display: none;
+}
+
+
+/* =========================================
+   SUBMIT BUTTON
+========================================= */
+
+.career-submit-area {
+    margin-top: 30px;
+    display: flex;
+    align-items: center;
+    gap: 18px;
+    flex-wrap: wrap;
+}
+
+.career-submit-area button {
+    border: none;
+    cursor: pointer;
+}
+
+.career-submit-area button:disabled {
+    opacity: 0.65;
+    cursor: not-allowed;
+}
+
+.career-form-note {
+    color: var(--text-light);
+    font-size: 12px;
+    line-height: 1.6;
+    max-width: 260px;
+}
+
+
+/* =========================================
+   STATUS MESSAGE
+========================================= */
+
+.career-status {
+    display: none;
+    margin-top: 22px;
+    padding: 16px 18px;
+    border-radius: 10px;
+    font-size: 14px;
+    line-height: 1.7;
+}
+
+.career-status.success {
+    display: block;
+    color: #155B36;
+    background: #E7F4EA;
+    border: 1px solid #B8DEC2;
+}
+
+.career-status.error {
+    display: block;
+    color: #9B2727;
+    background: #FCECEC;
+    border: 1px solid #EBC4C4;
+}
+
+.career-status.loading {
+    display: block;
+    color: var(--primary);
+    background: #EDF4ED;
+    border: 1px solid var(--border);
+}
+
+
+/* =========================================
+   SUCCESS MESSAGE
+========================================= */
+
+.career-success-message {
+    text-align: center;
+    padding: 12px 5px;
+}
+
+.career-success-message .success-icon {
+    width: 64px;
+    height: 64px;
+    margin: 0 auto 16px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 50%;
+    background: #D5EBDD;
+    color: #267653;
+    font-size: 30px;
+}
+
+.career-success-message h3 {
+    color: #174D38;
+    font-family: var(--font-heading);
+    font-size: clamp(20px, 3vw, 24px);
+    font-weight: 800;
+    line-height: 1.35;
+    margin-bottom: 12px;
+}
+
+.career-success-message p {
+    color: #355B47;
+    font-size: 15px;
+    line-height: 1.75;
+    margin: 5px 0;
+}
+
+
+/* =========================================
+   HONEYPOT
+========================================= */
+
+.career-honeypot {
+    position: absolute;
+    left: -9999px;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+}
+
+
+/* =========================================
+   RESPONSIVE
+========================================= */
+
+@media (max-width: 768px) {
+
+    .career-hero {
+        min-height: 400px;
+    }
+
+    .career-hero .page-hero-content {
+        padding-top: 115px;
+        padding-bottom: 65px;
+    }
+
+    .career-intro-section {
+        padding: 65px 0 35px;
+    }
+
+    .career-application-section {
+        padding: 35px 0 70px;
+    }
+
+    .career-form-wrapper {
+        padding: 30px 22px;
+    }
+
+    .career-form-grid {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    .career-submit-area {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+}
+
+@media (max-width: 480px) {
+
+    .career-hero-label {
+        font-size: 12px;
+        letter-spacing: 2px;
+    }
+
+    .career-hero .page-hero-content > p {
+        font-size: 15px;
+    }
+
+    .career-form-wrapper {
+        padding: 25px 17px;
+    }
+
+    .career-upload-box {
+        min-height: 155px;
+        padding: 18px;
+    }
+
+    .career-success-message {
+        padding: 8px 0;
+    }
+
+    .career-success-message p {
+        font-size: 14px;
+    }
+
+}

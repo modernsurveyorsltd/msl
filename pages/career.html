@@ -1,0 +1,331 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Career Opportunities | Modern Surveyors LTD.</title>
+
+    <meta name="description"
+        content="Explore career opportunities at Modern Surveyors Limited and submit your CV for consideration.">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Manrope:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+    <link rel="stylesheet" href="../css/scroll-reveal.css">
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/career.css">
+    <link rel="stylesheet" href="../css/responsive.css">
+</head>
+
+<body data-base="../" data-page="career">
+
+    <!-- NAVBAR -->
+    <div id="navbar-container"></div>
+
+    <main>
+
+        <!-- CAREER HERO -->
+        <section class="page-hero career-hero">
+
+            <div class="page-hero-overlay"></div>
+
+            <div class="container page-hero-content">
+
+                <span class="career-hero-label">
+                    CAREER OPPORTUNITIES
+                </span>
+
+                <h1>
+                    Build Your Career.
+                    <span>Grow With Us.</span>
+                </h1>
+
+                <p>
+                    Be part of a professional team built on experience,
+                    integrity and a commitment to excellence.
+                </p>
+
+            </div>
+
+        </section>
+
+
+        <!-- CAREER INTRO -->
+        <section class="career-intro-section">
+
+            <div class="container">
+
+                <div class="career-intro-content">
+
+                    <span class="section-label">
+                        JOIN OUR TEAM
+                    </span>
+
+                    <h2>
+                        Take the Next Step in
+                        <span>Your Professional Journey</span>
+                    </h2>
+
+                    <p>
+                        Modern Surveyors Limited welcomes applications
+                        from motivated individuals interested in
+                        contributing to our professional work in
+                        surveying, insurance loss assessment and
+                        property valuation.
+                    </p>
+
+                    <p>
+                        Submit your details and CV through the
+                        application form. Our team will review
+                        your application for relevant opportunities.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- APPLICATION FORM -->
+        <section class="career-application-section">
+
+            <div class="container">
+
+                <div class="career-form-wrapper">
+
+                    <div class="career-form-heading">
+
+                        <span class="section-label">
+                            APPLICATION FORM
+                        </span>
+
+                        <h2>
+                            Submit Your <span>CV</span>
+                        </h2>
+
+                        <p>
+                            Complete the form below and upload your
+                            latest CV for consideration.
+                        </p>
+
+                    </div>
+
+
+                    <form id="careerForm"
+                        class="career-form"
+                        method="POST"
+                        enctype="application/x-www-form-urlencoded"
+                        target="uploadFrame"
+                        novalidate>
+
+                        <div class="career-form-grid">
+
+                            <!-- FULL NAME -->
+                            <div class="career-field">
+
+                                <label for="applicantName">
+                                    Full Name *
+                                </label>
+
+                                <input
+                                    type="text"
+                                    id="applicantName"
+                                    name="name"
+                                    placeholder="Enter your full name"
+                                    maxlength="100"
+                                    required>
+
+                            </div>
+
+
+                            <!-- EMAIL -->
+                            <div class="career-field">
+
+                                <label for="applicantEmail">
+                                    Email Address *
+                                </label>
+
+                                <input
+                                    type="email"
+                                    id="applicantEmail"
+                                    name="email"
+                                    placeholder="Enter your email address"
+                                    maxlength="150"
+                                    required>
+
+                            </div>
+
+
+                            <!-- PHONE -->
+                            <div class="career-field">
+
+                                <label for="applicantPhone">
+                                    Phone Number *
+                                </label>
+
+                                <input
+                                    type="tel"
+                                    id="applicantPhone"
+                                    name="phone"
+                                    placeholder="Enter your phone number"
+                                    maxlength="25"
+                                    required>
+
+                            </div>
+
+
+                            <!-- POSITION -->
+                            <div class="career-field">
+
+                                <label for="applicantPosition">
+                                    Position Applied For *
+                                </label>
+
+                                <input
+                                    type="text"
+                                    id="applicantPosition"
+                                    name="position"
+                                    placeholder="Enter the position you are applying for"
+                                    maxlength="100"
+                                    required>
+
+                            </div>
+
+                        </div>
+
+
+                        <!-- CV UPLOAD -->
+                        <div class="career-field career-upload-field">
+
+                            <label for="applicantCV">
+                                Upload Your CV *
+                            </label>
+
+                            <label class="career-upload-box"
+                                for="applicantCV">
+
+                                <span class="career-upload-icon">
+                                    <i class="fa-solid fa-cloud-arrow-up"></i>
+                                </span>
+
+                                <strong id="uploadTitle">
+                                    Choose Your CV
+                                </strong>
+
+                                <span id="uploadDescription">
+                                    PDF, DOC or DOCX · Maximum 10 MB
+                                </span>
+
+                                <input
+                                    type="file"
+                                    id="applicantCV"
+                                    accept=".pdf,.doc,.docx"
+                                    required>
+
+                            </label>
+
+                        </div>
+
+
+                        <!-- HONEYPOT FIELD -->
+                        <div class="career-honeypot"
+                            aria-hidden="true">
+
+                            <label for="website">
+                                Leave this field empty
+                            </label>
+
+                            <input
+                                type="text"
+                                id="website"
+                                name="website"
+                                tabindex="-1"
+                                autocomplete="off">
+
+                        </div>
+
+
+                        <!-- HIDDEN UPLOAD DATA -->
+                        <input type="hidden"
+                            name="cvName"
+                            id="cvName">
+
+                        <input type="hidden"
+                            name="cvType"
+                            id="cvType">
+
+                        <input type="hidden"
+                            name="cvData"
+                            id="cvData">
+
+
+                        <!-- SUBMIT -->
+                        <div class="career-submit-area">
+
+                            <button type="submit"
+                                id="careerSubmitBtn"
+                                class="btn btn-primary">
+
+                                Submit Application
+                                <i class="fa-solid fa-arrow-right"></i>
+
+                            </button>
+
+                            <p class="career-form-note">
+                                Your CV will be submitted for
+                                recruitment consideration.
+                            </p>
+
+                        </div>
+
+
+                        <!-- STATUS MESSAGE -->
+                        <div id="careerStatus"
+                            class="career-status"
+                            role="status"
+                            aria-live="polite">
+                        </div>
+
+                    </form>
+
+
+                    <!-- HIDDEN IFRAME -->
+                    <iframe
+                        name="uploadFrame"
+                        id="uploadFrame"
+                        title="CV upload response"
+                        hidden>
+                    </iframe>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- FOOTER -->
+    <div id="footer-container"></div>
+
+
+    <!-- JAVASCRIPT -->
+    <script src="../js/scroll-reveal.js"></script>
+    <script src="../js/components.js"></script>
+    <script src="../js/main.js"></script>
+    <script src="../js/career.js"></script>
+
+</body>
+</html>
