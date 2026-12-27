@@ -271,18 +271,19 @@ img {
     height: 40px;
     padding: 0 18px;
     border-radius: 50px;
-    background: var(--accent);
-    border: 1px solid var(--accent);
+    background: #dfae4c;
+    border: 1px solid #dfae4c;
     color: var(--primary-dark);
     font-size: 13px;
     font-weight: 700;
     white-space: nowrap;
-    transition: background 0.3s ease, transform 0.3s ease;
+    transition: transform 0.3s ease;
 }
 
 .site-header .navbar-cta:hover {
-    background: var(--accent-light);
-    border-color: var(--accent-light);
+    background: #dfae4c;
+    border-color: #dfae4c;
+    color: var(--primary-dark);
     transform: translateY(-2px);
 }
 
